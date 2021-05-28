@@ -18,9 +18,9 @@ Welcome to the islr-readers.github.io wiki!
       1. c Exchange rate -- regression, prediction
 1. Bias-variance
 1. Real world
-      1. Classification -- votes, prediction
-      1. Regression -- What drives wealth inequality? Inference
-      1. Cluster analysis -- 
+      1. a Classification -- votes, prediction
+      1. b Regression -- What drives wealth inequality? Inference
+      1. c Cluster analysis -- 
 
 # Lucas 
 - Lucas test edit.
